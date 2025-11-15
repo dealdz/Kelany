@@ -1,0 +1,5 @@
+{
+  "name": "StockPilot - Inventory Management",
+  "description": "A complete, production-quality inventory management application named 'StockPilot'. It is responsive, working on both mobile phones and tablets, with a clean, modern, and intuitive user interface for managing warehouses, items, orders, and transactions.",
+  "requestFramePermissions": []
+}
